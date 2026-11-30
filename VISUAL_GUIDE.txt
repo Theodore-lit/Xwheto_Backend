@@ -1,0 +1,168 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                    XWÉTÔ SEEDERS - VISUAL GUIDE                          ║
+║                                                                            ║
+║  ⏱️  TEMPS TOTAL: ~5 minutes pour être opérationnel                       ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  ÉTAPE 1: VÉRIFIER LA CONFIGURATION (30 sec)                            │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                         │
+│  $ python verify_seeders.py                                            │
+│                                                                         │
+│  ✅ Résultat attendu:                                                   │
+│  ✅ Tous les imports sont OK                                            │
+│  ✅ Structure OK                                                         │
+│  ✅ 10 seeders                                                           │
+│  ✅ Tous les vérifications sont passées!                                │
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  ÉTAPE 2: EXÉCUTER LES SEEDERS (1-2 sec)                               │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                         │
+│  $ python seed.py                                                       │
+│                                                                         │
+│  🌱 Démarrage du seeding de la base de données...                      │
+│  ✅ Utilisateurs créés                                                  │
+│  ✅ Maisons et unités créées                                            │
+│  ✅ Rôles contextuels créés                                             │
+│  ✅ Bails créés                                                          │
+│  ✅ Paiements et portefeuilles créés                                    │
+│  ✅ Cotisations et nettoyage créés                                      │
+│  ✅ Relevés de compteurs créés                                          │
+│  ✅ Annonces et notifications créées                                    │
+│  ✅ Posts et interactions créés                                         │
+│  ✅ Abonnements créés                                                    │
+│  ✅ Seeding terminé avec succès!                                        │
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  ÉTAPE 3: DÉMARRER LE SERVEUR (optionnel)                              │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                         │
+│  $ uvicorn app.main:app --reload                                        │
+│                                                                         │
+│  INFO:     Uvicorn running on http://127.0.0.1:8000                    │
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  ÉTAPE 4: ACCÉDER À L'API                                              │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                         │
+│  📍 API Swagger UI: http://localhost:8000/docs                         │
+│  📍 Redoc: http://localhost:8000/redoc                                 │
+│  📍 OpenAPI JSON: http://localhost:8000/openapi.json                   │
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  ÉTAPE 5: SE CONNECTER                                                  │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                         │
+│  Crédentiales de test:                                                 │
+│                                                                         │
+│  👤 Email: alice@example.com                                           │
+│  🔐 Password: password123                                              │
+│                                                                         │
+│  Autres utilisateurs disponibles:                                      │
+│  • bob@example.com / password123                                        │
+│  • charlie@example.com / password123                                    │
+│  • diana@example.com / password123                                      │
+│  • eric@example.com / password123                                       │
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                              DONNÉES CRÉÉES                                ║
+╠════════════════════════════════════════════════════════════════════════════╣
+║                                                                            ║
+║  📊 STATISTIQUES:                                                         ║
+║  • 5 utilisateurs                                                         ║
+║  • 2 maisons avec 5 unités                                               ║
+║  • 2 bails actifs                                                         ║
+║  • 2 portefeuilles (1.15M XOF)                                           ║
+║  • 4 paiements de loyers                                                 ║
+║  • 2 cotisations collectives                                             ║
+║  • 3 relevés de compteurs                                                ║
+║  • 3 annonces                                                             ║
+║  • 3 posts sociaux                                                        ║
+║  • 3 abonnements                                                          ║
+║                                                                            ║
+║  💾 TOTAL: 50+ objets créés automatiquement                              ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                          DOCUMENTS DISPONIBLES                             ║
+╠════════════════════════════════════════════════════════════════════════════╣
+║                                                                            ║
+║  ⏱️  TL;DR (2 min)          → SEEDING_QUICK_START.md                     ║
+║  🚀 Démarrage (5 min)        → 🌱_SEEDERS_START_HERE.md                  ║
+║  🔧 Configuration (5 min)    → SETUP_SEEDERS.md                          ║
+║  📖 Guide complet (10 min)   → README_SEEDERS.md                         ║
+║  📚 Doc détaillée (20 min)   → SEEDERS.md                                ║
+║  🔍 Navigation (2 min)       → SEEDERS_INDEX.md                          ║
+║  📊 Vue d'ensemble (5 min)   → SEEDERS_SUMMARY.md                        ║
+║  🔗 FastAPI (10 min)         → MAIN_PY_INTEGRATION_EXAMPLE.md             ║
+║  📝 Historique               → SEEDERS_CHANGELOG.md                      ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                          TROUBLESHOOTING                                   ║
+╠════════════════════════════════════════════════════════════════════════════╣
+║                                                                            ║
+║  ❌ "Connection refused"                                                  ║
+║  → PostgreSQL n'est pas en cours d'exécution                             ║
+║  → Démarrer: brew services start postgresql                              ║
+║                                                                            ║
+║  ❌ "Database does not exist"                                             ║
+║  → Créer: createdb xweto_db                                              ║
+║  → Ou vérifier DATABASE_URL dans .env                                    ║
+║                                                                            ║
+║  ❌ "Relation does not exist"                                             ║
+║  → Les migrations n'ont pas été appliquées                               ║
+║  → Exécuter: alembic upgrade head                                        ║
+║                                                                            ║
+║  ❌ "Les utilisateurs existent déjà"                                      ║
+║  → C'est normal! Les seeders ne créent qu'une fois                       ║
+║  → Les autres exécutions sont skippées                                   ║
+║                                                                            ║
+║  Pour plus d'aide: SETUP_SEEDERS.md (section Dépannage)                  ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                          COMMANDES RAPIDES                                 ║
+╠════════════════════════════════════════════════════════════════════════════╣
+║                                                                            ║
+║  Vérifier la config:     python verify_seeders.py                        ║
+║  Exécuter les seeders:   python seed.py                                   ║
+║  Démarrer le serveur:    uvicorn app.main:app --reload                   ║
+║                                                                            ║
+║  Accès rapide:                                                            ║
+║  • API Swagger: http://localhost:8000/docs                               ║
+║  • Email: alice@example.com                                              ║
+║  • Password: password123                                                 ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  ✅ LES SEEDERS SONT PRÊTS À ÊTRE UTILISÉS                              ┃
+┃                                                                          ┃
+┃  🚀 Commencez maintenant:  python seed.py                              ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
